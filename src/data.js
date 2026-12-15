@@ -1,3 +1,4 @@
+import fotoPerfil from "./assets/foto-perfil.png";
 import mascotaImg from "./assets/gestor-mascotas.png";
 import bodasImg from "./assets/gestor-bodas.png";
 import weatherImg from "./assets/weather-app.png";
@@ -33,6 +34,7 @@ export const tech = {
 };
 
 export const profile = {
+  photo: fotoPerfil,
   name: "David van Overbeek",
   role: "Desarrollador Web Full-Stack",
   tagline:
