@@ -109,7 +109,7 @@ export const projects = [
   },
   {
     title: "Joyeria E-comerce",
-    type: "Fullstack",
+    type: "Full-stack",
     description:
       "Web app de E-comerce de Joyeria con uso de backend en Node y frontend en Angular.",
     stack: ["html", "scss", "ts", "angular", "node"],
